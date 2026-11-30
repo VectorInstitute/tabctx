@@ -4153,7 +4153,7 @@ wheels = [
 
 [[package]]
 name = "tabpfn"
-version = "10.2.0"
+version = "10.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "einops" },
@@ -4175,9 +4175,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/21/96/3dab0bed8c86f39f77ed9564e73fda6c3fe4abbd7cc831560413c1d8aeba/tabpfn-10.2.0.tar.gz", hash = "sha256:662b6434adba41f9fd2b74b5ff058c8cd99f2ed9fd23de9e54f33f7599a02d0f", size = 1014931, upload-time = "2026-11-17T18:53:02.266Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/f3/5e8db463e8d002082dd2dd38be230a5d5226cabefd0ed565d0256922d3d5/tabpfn-10.3.0.tar.gz", hash = "sha256:4e751ea2e9283e9a18d92f05b13713aad4b2676196fa9e9c5b936d7f34192346", size = 1059362, upload-time = "2026-11-26T19:43:16.606Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/59/b52bd5eb92fee171e4be138bf8a8241faf25a3d33ee98719cacac9d59f45/tabpfn-10.2.0-py3-none-any.whl", hash = "sha256:a685df80e1c9eb90762334713de650fdc60391560f87b893338eae88d2467e1f", size = 905932, upload-time = "2026-11-17T18:53:00.328Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/3e/0d9aa989798922c8a37ab718015940928042c9d59adc6f1f5afbd7c7c51a/tabpfn-10.3.0-py3-none-any.whl", hash = "sha256:dc49b759919214c3db55dfc4c4f6b13b475bbff7a45f52f3003eae4054fcef22", size = 938840, upload-time = "2026-11-26T19:43:14.59Z" },
 ]
 
 [[package]]
