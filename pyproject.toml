@@ -38,7 +38,9 @@ Roadmap = "https://github.com/VectorInstitute/tabctx/blob/main/ROADMAP.md"
 tabicl = ["tabicl>=2.2.1", "torch"]
 # TabPFN v8+ weights are license-gated by PriorLabs: register at
 # https://ux.priorlabs.ai, accept the license, export TABPFN_TOKEN.
-tabpfn = ["tabpfn", "torch"]
+# scikit-learn<1.10: tabpfn (<=10.4.0) imports sklearn.utils._dataframe.is_pandas_df,
+# which scikit-learn 1.10 removed (ImportError on `import tabpfn`).
+tabpfn = ["tabpfn", "torch", "scikit-learn<1.10"]
 # TabDPT (Layer 6): Apache-2.0 code and weights; the weights download from
 # Hugging Face on first use.
 # >=1.3.2: the release with the network-sharing hook (_load_model) this
