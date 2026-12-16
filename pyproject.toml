@@ -40,7 +40,7 @@ tabicl = ["tabicl>=2.2.1", "torch"]
 # https://ux.priorlabs.ai, accept the license, export TABPFN_TOKEN.
 # scikit-learn<1.10: tabpfn (<=10.4.0) imports sklearn.utils._dataframe.is_pandas_df,
 # which scikit-learn 1.10 removed (ImportError on `import tabpfn`).
-tabpfn = ["tabpfn", "torch", "scikit-learn<1.10"]
+tabpfn = ["tabpfn", "torch", "scikit-learn<1.11"]
 # TabDPT (Layer 6): Apache-2.0 code and weights; the weights download from
 # Hugging Face on first use.
 # >=1.3.2: the release with the network-sharing hook (_load_model) this
@@ -81,7 +81,7 @@ standalone = [
 # The scikit-learn-style estimators (tabctx.estimators); pyarrow sends
 # tables as Parquet (without it, gzip CSV). pandas: the estimators take
 # DataFrames, and scikit-learn's own loaders (fetch_openml) return them.
-client = ["scikit-learn>=1.6", "pyarrow>=14", "pandas>=2.0"]
+client = ["scikit-learn>=1.10.0", "pyarrow>=14", "pandas>=2.0"]
 # tabctx-mcp: the models as tools for coding agents (MCP server and CLI).
 mcp = ["tabctx[client]", "pandas>=2.0", "mcp>=2.3"]
 dev = ["pytest>=7.0", "pytest-cov", "httpx"]
