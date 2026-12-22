@@ -83,7 +83,7 @@ standalone = [
 # DataFrames, and scikit-learn's own loaders (fetch_openml) return them.
 client = ["scikit-learn>=1.10.0", "pyarrow>=14", "pandas>=2.0"]
 # tabctx-mcp: the models as tools for coding agents (MCP server and CLI).
-mcp = ["tabctx[client]", "pandas>=2.0", "mcp>=2.3"]
+mcp = ["tabctx[client]", "pandas>=2.0", "mcp>=2.4.0"]
 dev = ["pytest>=7.0", "pytest-cov", "httpx"]
 
 [dependency-groups]
