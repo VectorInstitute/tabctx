@@ -64,7 +64,7 @@ serve = [
     "fastapi",
     "uvicorn[standard]",
     "jinja2",
-    "pyarrow>=14",
+    "pyarrow>=27.0.0",
     "python-multipart>=0.0.37",
     # the agent demo's web app (examples/agent_demo/ui), in the unit tests
     "fastapi",
@@ -75,13 +75,13 @@ serve = [
 standalone = [
     "fastapi",
     "uvicorn[standard]",
-    "pyarrow>=14",
+    "pyarrow>=27.0.0",
     "python-multipart>=0.0.37",
 ]
 # The scikit-learn-style estimators (tabctx.estimators); pyarrow sends
 # tables as Parquet (without it, gzip CSV). pandas: the estimators take
 # DataFrames, and scikit-learn's own loaders (fetch_openml) return them.
-client = ["scikit-learn>=1.10.0", "pyarrow>=14", "pandas>=2.0"]
+client = ["scikit-learn>=1.10.0", "pyarrow>=27.0.0", "pandas>=2.0"]
 # tabctx-mcp: the models as tools for coding agents (MCP server and CLI).
 mcp = ["tabctx[client]", "pandas>=2.0", "mcp>=2.4.0"]
 dev = ["pytest>=7.0", "pytest-cov", "httpx"]
@@ -97,7 +97,7 @@ dev = [
     "httpx",
     "pre-commit",
     "ruff",
-    "pyarrow>=14",
+    "pyarrow>=27.0.0",
     "python-multipart>=0.0.37",
     # The standalone host's unit tests exercise the full HTTP service
     # in-process (no server, no ray) via httpx's ASGI transport.
@@ -119,7 +119,7 @@ docs = [
     "fastapi",
     "uvicorn",
     "python-multipart>=0.0.37",
-    "pyarrow>=14",
+    "pyarrow>=27.0.0",
 ]
 
 [tool.ruff]
